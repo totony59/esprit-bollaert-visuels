@@ -18,5 +18,15 @@
     ],
     "date": "2026-11-22",
     "gagnant": null
+  },
+  {
+    "poste": "LE DÉFENSEUR CENTRAL",
+    "joueurs": [
+      "Jean-Guy Wallemme",
+      "Kevin Danso",
+      "Facundo Medina"
+    ],
+    "date": "2026-11-29",
+    "gagnant": null
   }
 ]
