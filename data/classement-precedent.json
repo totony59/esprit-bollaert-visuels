@@ -1,6 +1,1 @@
-{"journee": 12, "date": "2026-11-29", "clubs": [
-{"club":"PSG","pts":29,"diff":15},{"club":"Paris FC","pts":23,"diff":10},{"club":"Marseille","pts":21,"diff":9},{"club":"Brest","pts":21,"diff":8},
-{"club":"Lille","pts":21,"diff":5},{"club":"Nice","pts":20,"diff":5},{"club":"Lyon","pts":20,"diff":5},{"club":"Monaco","pts":20,"diff":4},
-{"club":"Lens","pts":17,"diff":5},{"club":"Toulouse","pts":17,"diff":2},{"club":"Rennes","pts":17,"diff":-1},{"club":"Lorient","pts":16,"diff":-1},
-{"club":"Le Mans","pts":14,"diff":-5},{"club":"Strasbourg","pts":13,"diff":-3},{"club":"Troyes","pts":11,"diff":-11},{"club":"Auxerre","pts":11,"diff":-13},
-{"club":"Angers","pts":8,"diff":-17},{"club":"Le Havre","pts":2,"diff":-17}]}
+{"journee": 13, "date": "2026-12-06", "clubs": [{"club": "PSG", "pts": 32, "diff": 17}, {"club": "Marseille", "pts": 24, "diff": 10}, {"club": "Paris FC", "pts": 24, "diff": 10}, {"club": "Lyon", "pts": 23, "diff": 6}, {"club": "Monaco", "pts": 23, "diff": 5}, {"club": "Lille", "pts": 22, "diff": 5}, {"club": "Brest", "pts": 21, "diff": 7}, {"club": "Nice", "pts": 20, "diff": 4}, {"club": "Rennes", "pts": 20, "diff": 0}, {"club": "Lorient", "pts": 19, "diff": 1}, {"club": "Lens", "pts": 17, "diff": 4}, {"club": "Toulouse", "pts": 17, "diff": 0}, {"club": "Le Mans", "pts": 15, "diff": -5}, {"club": "Strasbourg", "pts": 13, "diff": -5}, {"club": "Auxerre", "pts": 12, "diff": -13}, {"club": "Troyes", "pts": 11, "diff": -12}, {"club": "Angers", "pts": 8, "diff": -18}, {"club": "Le Havre", "pts": 5, "diff": -16}]}
