@@ -37,6 +37,6 @@ inner = f"""<style>
 <div class="q">{e(d['question']).replace(' ?', '&nbsp;?')} 👇</div></div>"""
 doc = gen.page("STATS", inner, True, fond="match")
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1080})
+    b = p.chromium.launch(**({"executable_path": "/opt/pw-browsers/chromium"} if __import__("os").path.isfile("/opt/pw-browsers/chromium") else {})); pg = b.new_page(viewport={"width": 1080, "height": 1080})
     pg.set_content(doc, wait_until="load"); pg.wait_for_timeout(150); pg.screenshot(path=out); b.close()
 print(out)

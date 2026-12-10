@@ -62,7 +62,7 @@ def main():
     a = [x.replace(" ?", " ?").replace(" !", " !") for x in a]
     doc = gen.page(NOMS[kind].split()[-1], CSS + f'<div class="rb">{inner(kind, a)}</div>', True, fond="question")
     with sync_playwright() as p:
-        b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1080})
+        b = p.chromium.launch(**({"executable_path": "/opt/pw-browsers/chromium"} if __import__("os").path.isfile("/opt/pw-browsers/chromium") else {})); pg = b.new_page(viewport={"width": 1080, "height": 1080})
         pg.set_content(doc, wait_until="load"); pg.wait_for_timeout(150); pg.screenshot(path=out); b.close()
     print(out)
 
