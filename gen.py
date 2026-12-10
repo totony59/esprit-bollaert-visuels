@@ -13,7 +13,7 @@ sans logo ni ballon étoilé officiels de l'UEFA) :
   python3 gen.py prono    out.png "LENS" "CÔME" "MERCREDI 21H" --ldc
   python3 gen.py resultat out.png "VICTOIRE" "LENS" "2" "1" "CÔME" "LIGUE DES CHAMPIONS" --ldc
 """
-import sys, html, pathlib, base64, unicodedata
+import os, sys, html, pathlib, base64, unicodedata
 from playwright.sync_api import sync_playwright
 
 BRAND = "ESPRIT BOLLAERT DESIGN"
@@ -357,7 +357,8 @@ def main():
             for a in args]
     doc = build(kind, args)
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        _exe = "/opt/pw-browsers/chromium"
+        b = p.chromium.launch(executable_path=_exe) if os.path.isfile(_exe) else p.chromium.launch()
         pg = b.new_page(viewport={"width": 1080, "height": 1080})
         pg.set_content(doc, wait_until="load")
         pg.wait_for_timeout(150)
