@@ -23,7 +23,7 @@ W_=(255,255,255)
 M=[("Bernard Hinault",48.484,-2.633,(30, 120, 70),W_,"Yffiniac · vélo"),("Louison Bobet",48.189,-2.193,(30, 120, 70),W_,"Saint-Méen-le-Grand · vélo"),
 ("Warren Barguil",47.805,-3.278,(30, 120, 70),W_,"Hennebont · vélo"),("Cyrille Guimard",47.178,-1.623,(30, 120, 70),W_,"Bouguenais · vélo"),
 ("Lucien Petit-Breton",47.541,-1.886,(30, 120, 70),W_,"Plessé · vélo"),("Yoann Gourcuff",47.745,-3.426,(30, 78, 160),W_,"Ploemeur · foot"),
-("Paul Le Guen",47.996,-4.102,(30, 78, 160),W_,"Quimper · foot"),("Stéphane Guivarc'h",47.873,-3.918,(30, 78, 160),W_,"Concarneau · foot"),
+("Paul Le Guen",48.437,-4.234,(30, 78, 160),W_,"Pencran · foot"),("Stéphane Guivarc'h",47.873,-3.918,(30, 78, 160),W_,"Concarneau · foot"),
 ("Mickaël Landreau",46.993,-1.809,(30, 78, 160),W_,"Machecoul · foot"),("Éric Tabarly",47.218,-1.554,(20, 40, 80),W_,"Nantes · voile"),
 ("Michel Desjoyeaux",47.873,-3.918,(20, 40, 80),W_,"Concarneau · voile"),("Thomas Coville",48.112,-1.680,(20, 40, 80),W_,"Rennes · voile"),
 ("Pierre-Ambroise Bosse",47.218,-1.554,(200, 90, 30),W_,"Nantes · athlétisme"),
