@@ -19,3 +19,8 @@ Rappel automatique chaque lundi 10h dans la session Claude pour vérifier la sem
 ## Vendredi 16h — La Bretagne vue par vous (mise à jour hebdo)
 - 11/12 relance « quel est votre coin de paradis ? » ✅ programmée (aucun nouveau lieu depuis le 12/11)
 - 18/12 et suivants : mise à jour avec les lieux cités sous le post du 11/12 (exporter ses commentaires)
+
+## Contrôle qualité obligatoire avant toute carte (Anthony, 12/12)
+- Limites des départements : uniquement le fond EXACT (departements.geojson) — plus jamais l'affiche ChatGPT, dont les contours sont faux.
+- Vérifier aussi : bandeau/compteur à jour (pas de « +32 » recyclé), chaque lieu dans le bon département, orthographe.
+- Affiche « vue par vous » : bretagne/carte_vue_par_vous/affiche_exacte.py lieux_coords.csv sortie.png
