@@ -20,14 +20,14 @@ d.text((W//2,150*S),'DE BRETAGNE',font=F('ExtraBold',72),fill=(240,196,110),anch
 d.text((W//2,212*S),'Celle de votre pays est sur la carte ?',font=F('Medium',28),fill=(220,220,225),anchor='mm')
 d.rectangle([0,250*S,W,256*S],fill=(30,78,121))
 W_=(255,255,255)
-M=[("La Bigoudène",47.866,-4.223,(150, 30, 40),W_,"Pont-l'Abbé"),("La Glazik",47.996,-4.102,(20, 40, 80),W_,"Quimper"),
-("La Penn Sardin",48.093,-4.329,(20, 40, 80),W_,"Douarnenez"),("La Giz Fouen",47.893,-4.000,(30, 110, 70),W_,"Fouesnant"),
-("La coiffe de Pont-Aven",47.855,-3.747,(150, 30, 40),W_,"Pont-Aven"),("La Plougastel",48.373,-4.370,(30, 110, 70),W_,"Plougastel"),
-("La Capiste",48.012,-4.538,(20, 40, 80),W_,"Cap Sizun"),("La Léonarde",48.684,-3.985,(150, 30, 40),W_,"Saint-Pol-de-Léon"),
-("La Trégorroise",48.732,-3.457,(30, 110, 70),W_,"Lannion"),("La Paimpolaise",48.778,-3.047,(20, 40, 80),W_,"Paimpol"),
-("La coiffe du Poher",48.276,-3.573,(150, 30, 40),W_,"Carhaix"),("La Pourlet",48.067,-3.207,(30, 110, 70),W_,"Guémené-sur-Scorff"),
-("La coiffe d'Auray",47.668,-2.982,(20, 40, 80),W_,"Auray"),("La Rennaise",48.112,-1.680,(150, 30, 40),W_,"Rennes"),
-("La Guérandaise",47.328,-2.429,(30, 110, 70),W_,"Guérande"),("La Nantaise",47.218,-1.554,(20, 40, 80),W_,"Nantes"),
+M=[("Coiffe bigoudène",47.866,-4.223,(150, 30, 40),W_,"Pont-l'Abbé"),("Coiffe glazik",47.996,-4.102,(20, 40, 80),W_,"Quimper"),
+("Coiffe Penn Sardin",48.093,-4.329,(20, 40, 80),W_,"Douarnenez"),("Coiffe Giz Fouen",47.893,-4.000,(30, 110, 70),W_,"Pays de Fouesnant"),
+("Coiffe de Plougastel",48.373,-4.370,(30, 110, 70),W_,"Plougastel-Daoulas"),("Coiffe du Léon",48.684,-3.985,(150, 30, 40),W_,"Saint-Pol-de-Léon"),
+("Coiffe du Trégor",48.732,-3.457,(30, 110, 70),W_,"Lannion"),("Coiffe de Saint-Brieuc",48.514,-2.765,(20, 40, 80),W_,"Saint-Brieuc"),
+("Coiffe pourlet",48.067,-3.207,(30, 110, 70),W_,"Guémené-sur-Scorff"),("Coiffe d'Auray",47.668,-2.982,(20, 40, 80),W_,"Auray"),
+("Coiffe de Vannes",47.658,-2.760,(150, 30, 40),W_,"Vannes"),("Coiffe de Saint-Malo",48.649,-2.025,(150, 30, 40),W_,"Saint-Malo"),
+("Coiffe rennaise",48.112,-1.680,(30, 110, 70),W_,"Rennes"),("Coiffe guérandaise",47.328,-2.429,(30, 110, 70),W_,"Guérande"),
+("Coiffe nantaise",47.218,-1.554,(20, 40, 80),W_,"Nantes"),
 ]
 fb=F('ExtraBold',19); fs=F('Medium',13)
 pts=[px(*l93(lo,la)) for _,la,lo,*_ in M]
@@ -65,7 +65,7 @@ for i,b in L:
 for x,y in pts:
     r=6*S; d.ellipse([x-r,y-r,x+r,y+r],fill=NAVY,outline='white',width=2*S)
 by=ymax+18*S
-d.text((W//2,by+20*S),"Il en existait plus de 60 modèles en Bretagne !",font=F('Bold',26),fill=(30,30,40),anchor='mm')
+d.text((W//2,by+20*S),"Autrefois, chaque pays avait sa propre coiffe !",font=F('Bold',26),fill=(30,30,40),anchor='mm')
 d.text((W//2,H-110*S),"Il en manque ? Dites-le en commentaire !",font=F('Bold',34),fill=NAVY,anchor='mm')
 d.rectangle([0,H-70*S,W,H],fill=(20,20,22))
 d.text((W//2,H-35*S),'CAP SUR LA BRETAGNE',font=F('ExtraBold',30),fill='white',anchor='mm')

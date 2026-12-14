@@ -21,8 +21,8 @@ d.text((W//2,212*S),'Nés en Bretagne · épisode 3/5 : la mer',font=F('Medium',
 d.rectangle([0,250*S,W,256*S],fill=(30,78,121))
 W_=(255,255,255)
 M=[("Jacques Cartier",48.649,-2.025,(20, 60, 120),W_,"Saint-Malo · explorateur"),("Robert Surcouf",48.649,-2.025,(150, 30, 40),W_,"Saint-Malo · corsaire"),
-("Jacques Cassard",47.218,-1.554,(150, 30, 40),W_,"Nantes · corsaire"),("Hervé de Portzmoguer",48.437,-4.728,(150, 30, 40),W_,"Plouarzel · marin"),
-("Yves de Kerguelen",47.996,-4.102,(20, 60, 120),W_,"Quimper · explorateur"),("Jean-Marie Le Bris",47.873,-3.918,(20, 60, 120),W_,"Concarneau · pionnier"),
+("Jacques Cassard",47.218,-1.554,(150, 30, 40),W_,"Nantes · corsaire"),
+("Yves de Kerguelen",48.064,-3.985,(20, 60, 120),W_,"Landudal · explorateur"),("Jean-Marie Le Bris",47.873,-3.918,(20, 60, 120),W_,"Concarneau · pionnier"),
 ("Jean Le Cam",47.996,-4.102,(20, 110, 140),W_,"Quimper · navigateur"),("Loïck Peyron",47.218,-1.554,(20, 110, 140),W_,"Nantes · navigateur"),
 ]
 fb=F('ExtraBold',20); fs=F('Medium',13)
