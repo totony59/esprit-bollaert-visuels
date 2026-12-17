@@ -22,7 +22,7 @@ for f in g['features']:
     for poly in anneaux(f['geometry']):
         pts=[px(*l93(p[0],p[1])) for p in poly[0]]
         d.line(pts+[pts[0]],fill=(120,130,150) if br else (185,190,198),width=(3 if br else 2)*S,joint='curve')
-NOMS={'Finistère':(47.95,-3.85),'Côtes-d\'Armor':(48.36,-2.95),'Morbihan':(47.85,-2.80),'Ille-et-Vilaine':(48.05,-1.62),'Loire-Atlantique':(47.42,-1.75)}
+NOMS={'Finistère':(47.95,-3.85),'Côtes-d\'Armor':(48.36,-2.95),'Morbihan':(47.85,-2.80),'Ille-et-Vilaine':(48.32,-1.55),'Loire-Atlantique':(47.30,-1.62)}
 fn=F('Bold',30)
 for n,(la,lo) in NOMS.items():
     x,y=px(*l93(lo,la)); d.text((x,y),n,font=fn,fill=(150,140,120),anchor='mm')
