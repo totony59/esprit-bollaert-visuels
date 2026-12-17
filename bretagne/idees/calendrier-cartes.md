@@ -23,8 +23,9 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - 18/12 : 149 lieux (+24) ✅ programmée
 - 25/12 et suivants : mise à jour avec les lieux cités sous le dernier post « vue par vous » (exporter ses commentaires)
 
-## Lundi et mercredi 16h — duels
-- 21/12 Rochefort-en-Terre / Locronan ✅ · 23/12 Josselin / Combourg ✅
+## Lundi et mercredi 16h — (duels ARRÊTÉS le 17/12 par Anthony : ils ne marchent pas)
+- Nouveau format à définir avec Anthony (propositions du 17/12). Tant que rien n'est noté ici : ne rien programmer ces jours-là.
+- 21/12 et 23/12 : duels annulés.
 
 ## Contrôle qualité obligatoire avant toute carte (Anthony, 12/12)
 - Limites des départements : uniquement le fond EXACT (departements.geojson) — plus jamais l'affiche ChatGPT, dont les contours sont faux.
