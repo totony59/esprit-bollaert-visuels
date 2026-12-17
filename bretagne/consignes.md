@@ -286,8 +286,24 @@ Constat : les posts automatiques quotidiens (endroit du jour, rubriques de midi)
 - Méthode : export des commentaires du post « petit coin de paradis » (id 1385049348028097_122100792537536802),
   comparaison avec la carte réelle (export KML de My Maps, et pas seulement le CSV maître), vérification
   Nominatim, ajout dans le bon calque de My Maps, mise à jour du projet (carte-bretagne-vue-par-vous/lieux-maitre.csv).
-- Visuel validé par Anthony le 13/11 : SON affiche illustrée (bretagne/carte_vue_par_vous/fond_affiche.png)
-  avec tous les points de couleur par calque, sans noms. Scripts : place.py (masques départements),
-  tps.py (recalage sur repères + séparation des points), final.py (points + légende). Pour un nouveau
-  bandeau « +N lieux », demander à Anthony une nouvelle version de l'affiche à ChatGPT.
+- Visuel (décision d'Anthony du 12/12 : PLUS JAMAIS l'affiche ChatGPT, ses limites de départements sont fausses) :
+  python3 bretagne/carte_vue_par_vous/affiche_exacte.py bretagne/carte_vue_par_vous/lieux_coords.csv bretagne/visuels/AAAA-MM-JJ_carte_vue_par_vous_N.png "+N lieux"
+  (lancer depuis la racine du dépôt ; fond exact departements.geojson ; bandeau toujours recalculé, jamais recyclé).
+- Coordonnées : Nominatim (curl -A "capbzh-carte/1.0" "https://nominatim.openstreetmap.org/search?q=...&format=json&limit=1"), 1 requête/s,
+  vérifier que le département renvoyé est le bon ; corriger les fautes de frappe des abonnés (ex. « Kerbinet » = Kerhinet).
 - Lien public uniquement (viewer), jamais le lien d'édition. Pas de noms d'abonnés.
+
+## Duels du lundi et du mercredi 16h00 (repris le 17/12/2026)
+- Deux options bretonnes concrètes (villes, villages, châteaux, plages, plats, traditions), jamais une marque ni un sujet politique ; jamais un duel déjà fait (bretagne/fonds/duel-*).
+- Photos : vraies photos à licence vérifiée (CC0, DP, CC BY, CC BY-SA), par ex. celles déjà vérifiées des *_endroit_* (champ credit).
+  Téléchargement : curl -L -A "CapSurLaBretagne/1.0 (https://github.com/totony59/esprit-bollaert-visuels)" "https://commons.wikimedia.org/wiki/Special:FilePath/<fichier>?width=1200"
+- Fond : python3 bretagne/duel_fond.py gauche.jpg droite.jpg bretagne/fonds/duel-<sujet>.png ; visuel : python3 bretagne/visuel.py bretagne/visuels/AAAA-MM-JJ_duel_<sujet>.png --rubrique "LE DUEL" --titre "A OU B ?" --texte "<sous-titre>" --fond bretagne/fonds/duel-<sujet>.png --couleur "#1E4E79"
+- Texte : accroche, « 👍 pour A » / « ❤️ pour B », une question, crédit des deux photos. "retouche": false.
+
+## PROGRAMMATION AUTONOME (décision d'Anthony du 17/12/2026, prioritaire)
+« Tu peux tout programmer, il faut que même sans moi, quand je suis absent un certain temps, tu puisses préparer tout seul les prochaines publications. »
+Les posts du soir 16h00 (cartes, duels, mise à jour « vue par vous ») sont désormais préparés ET programmés sans validation préalable par la tâche planifiée hebdomadaire « Préparation semaine – Cap sur la Bretagne » (samedi), selon :
+- lundi : duel · mardi : « Nés en Bretagne » (voir idees/calendrier-cartes.md) · mercredi : duel · jeudi : carte thématique ou V2 d'une carte avec les ajouts des commentaires · vendredi : « La Bretagne vue par vous » (si au moins 5 nouveaux lieux ; sinon une question émotionnelle) · samedi : réel d'Anthony (rien) · dimanche : rien à 16h.
+- Contrôle qualité obligatoire : fond exact des départements, chaque lieu/fait vérifié par deux sources (et signaler toute contradiction entre sources dans le récap au lieu de trancher), orthographe, image regardée avant le push, pas de doublon de sujet.
+- Toujours un récap à Anthony avec les images ; il peut annuler (bretagne/annuler/<nom>.json avec {}).
+- Jamais : produits/t-shirts, pub, boost, MP, réponses aux commentaires, suppression de posts, lien d'édition My Maps, noms d'abonnés.
