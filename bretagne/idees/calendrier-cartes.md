@@ -24,8 +24,10 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - 25/12 et suivants : mise à jour avec les lieux cités sous le dernier post « vue par vous » (exporter ses commentaires)
 
 ## Lundi et mercredi 16h — (duels ARRÊTÉS le 17/12 par Anthony : ils ne marchent pas)
-- Nouveau format à définir avec Anthony (propositions du 17/12). Tant que rien n'est noté ici : ne rien programmer ces jours-là.
-- 21/12 et 23/12 : duels annulés.
+- Formats validés par Anthony le 17/12 : LUNDI « Tu sais que tu viens de Bretagne quand… » (bretagne/liste.py, rubrique « 100 % BRETON », V1 puis V2 avec les meilleures réponses des commentaires, sans nom d'abonné) ; MERCREDI « Avant / Maintenant » (une carte postale ancienne du DOMAINE PUBLIC d'un lieu très connu, + une photo actuelle du même lieu à licence vérifiée CC0/CC BY/CC BY-SA, en une seule image montée haut « VERS 1900 » / bas « AUJOURD'HUI » ; question « Vous l'avez connu comment ? » ; crédits des deux photos). En janvier : « Les mots qu'on ne dit qu'en Bretagne » (expressions vérifiées sur 2 sources). Garder le format qui marche le mieux.
+- 21/12 « Tu sais que tu viens de Bretagne quand… » V1 ✅ programmée
+- 23/12 « Avant / Maintenant » n°1 : À FAIRE (piste : Saint-Malo, Grand'Porte — Commons « Carte postale ancienne de Saint-Malo intramuros - Grand'porte et statue de Notre-Dame de la Grand'Porte.jpg », licence à vérifier)
+- 28/12 « Tu sais que tu viens de Bretagne quand… » V2 (avec les réponses du 21/12)
 
 ## Contrôle qualité obligatoire avant toute carte (Anthony, 12/12)
 - Limites des départements : uniquement le fond EXACT (departements.geojson) — plus jamais l'affiche ChatGPT, dont les contours sont faux.
