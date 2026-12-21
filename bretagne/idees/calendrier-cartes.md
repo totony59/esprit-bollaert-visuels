@@ -34,3 +34,11 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - Limites des départements : uniquement le fond EXACT (departements.geojson) — plus jamais l'affiche ChatGPT, dont les contours sont faux.
 - Vérifier aussi : bandeau/compteur à jour (pas de « +32 » recyclé), chaque lieu dans le bon département, orthographe.
 - Affiche « vue par vous » : bretagne/carte_vue_par_vous/affiche_exacte.py lieux_coords.csv sortie.png
+
+
+## Décisions d'Anthony du 21/12/2026
+- VENDREDI 16h = V2 d'une carte qui a cartonné (V2 festivals le 25/12 ✅). Ordre des suivantes : V2 spécialités, V2 Nés musique, V2 marques/coiffes selon les commentaires (export chiffré des commentaires de la V1, ajouts vérifiés 2 sources, contour doré = « ajouté grâce à vous »).
+- « La Bretagne vue par vous » : UNE FOIS PAR MOIS seulement, le PREMIER vendredi du mois (prochaine : vendredi 01/01/2027 → la décaler au vendredi 08/01 si le 01/01 paraît mal choisi ; ce jour-là pas de V2).
+- Jeu de la carte : lundi, mercredi, vendredi seulement (workflow modifié).
+- MERCREDI 30/12 : « Les mots qu'on ne dit qu'en Bretagne » n°1 (bretagne/liste.py, rubrique « 100 % BRETON »). Mots cités le plus par les abonnés sous le post du 15/12 (71 commentaires) : Ma Doué (beniget), Yec'hed mat, Kenavo, Trugarez, Diwall, À dreuz, En distribil, Louzou, War-raok, Demat. Traduction/sens de chaque mot vérifié sur 2 sources (dictionnaire breton en ligne, Office public de la langue bretonne, « Les Bretonnismes » d'Hervé Lossec…). Pas de juron ni de mot grossier. Question : « Lequel vous dites encore ? Et celui qu'on a oublié ? ».
+- Ensuite, alterner les mercredis : Avant / Maintenant ↔ Les mots (V2 avec les commentaires).

@@ -303,9 +303,10 @@ Constat : les posts automatiques quotidiens (endroit du jour, rubriques de midi)
 ## PROGRAMMATION AUTONOME (décision d'Anthony du 17/12/2026, prioritaire)
 « Tu peux tout programmer, il faut que même sans moi, quand je suis absent un certain temps, tu puisses préparer tout seul les prochaines publications. »
 Les posts du soir 16h00 (cartes, duels, mise à jour « vue par vous ») sont désormais préparés ET programmés sans validation préalable par la tâche planifiée hebdomadaire « Préparation semaine – Cap sur la Bretagne » (samedi), selon :
-- lundi : format à définir (plus de duel) · mardi : « Nés en Bretagne » (voir idees/calendrier-cartes.md) · mercredi : format à définir (plus de duel) · jeudi : carte thématique ou V2 d'une carte avec les ajouts des commentaires · vendredi : « La Bretagne vue par vous » (si au moins 5 nouveaux lieux ; sinon une question émotionnelle) · samedi : réel d'Anthony (rien) · dimanche : rien à 16h.
+- lundi : « Tu sais que tu viens de Bretagne quand… » (V1 puis V2) · mardi : « Nés en Bretagne » (voir idees/calendrier-cartes.md) · mercredi : « Avant / Maintenant » ou « Les mots qu'on ne dit qu'en Bretagne » (en alternance) · jeudi : carte thématique ou V2 d'une carte avec les ajouts des commentaires · vendredi : V2 d'une carte qui a cartonné ; « La Bretagne vue par vous » seulement le PREMIER vendredi du mois (décision du 21/12/2026) · samedi : réel d'Anthony (rien) · dimanche : rien à 16h.
 - Contrôle qualité obligatoire : fond exact des départements, chaque lieu/fait vérifié par deux sources (et signaler toute contradiction entre sources dans le récap au lieu de trancher), orthographe, image regardée avant le push, pas de doublon de sujet.
 - Toujours un récap à Anthony avec les images ; il peut annuler (bretagne/annuler/<nom>.json avec {}).
 - Jamais : produits/t-shirts, pub, boost, MP, réponses aux commentaires, suppression de posts, lien d'édition My Maps, noms d'abonnés.
 
 - 17/12/2026 : tâches « Endroit du jour » et « questions de 12h » mises en pause par Anthony (2 à 15 réactions). Seuls restent automatiques : jeu de la carte, quiz du dimanche, posts de 16h.
+- 21/12/2026 : jeu de la carte réduit à lundi, mercredi, vendredi.
