@@ -18,7 +18,7 @@ def toutes(path, maxi=5000, **p):
         out += r.get("data", []); nxt = r.get("paging", {}).get("next")
         r = get(nxt) if nxt else None
     return out
-posts = [get(i, fields="id,message,created_time,permalink_url,comments.summary(true).limit(0)") for i in []]
+posts = [get(i, fields="id,message,created_time,permalink_url,comments.summary(true).limit(0)") for i in ['1385049348028097_122120069025536802', '1385049348028097_122123659155536802']]
 res = []
 for p in posts:
     n = p.get("comments", {}).get("summary", {}).get("total_count", 0)
