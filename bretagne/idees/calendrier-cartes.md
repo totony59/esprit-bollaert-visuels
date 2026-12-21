@@ -8,7 +8,7 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - 22/12 n°3 mer ✅ programmée (décalée du 15/12)
 - 29/12 n°4 lettres (écrivains, poètes, conteurs)
 - 05/01 n°5 histoire
-- ensuite : V2 musique, V2 sport, V2 mer (avec les noms cités en commentaires, vérifiés), puis nouvelles séries (cinéma/télé, cuisine/chefs, sciences)
+- 12/01 n°6 cinéma & télé · 19/01 n°7 cuisine & chefs · 26/01 n°8 sciences & inventeurs · puis V2 musique, V2 sport (noms cités en commentaires, vérifiés) le vendredi
 
 ## Jeudi 16h — cartes thématiques (versions successives V2, V3…)
 - 26/11 spécialités ✅
@@ -27,7 +27,7 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - Formats validés par Anthony le 17/12 : LUNDI « Tu sais que tu viens de Bretagne quand… » (bretagne/liste.py, rubrique « 100 % BRETON », V1 puis V2 avec les meilleures réponses des commentaires, sans nom d'abonné) ; MERCREDI « Avant / Maintenant » (une carte postale ancienne du DOMAINE PUBLIC d'un lieu très connu, + une photo actuelle du même lieu à licence vérifiée CC0/CC BY/CC BY-SA, en une seule image montée haut « VERS 1900 » / bas « AUJOURD'HUI » ; question « Vous l'avez connu comment ? » ; crédits des deux photos). En janvier : « Les mots qu'on ne dit qu'en Bretagne » (expressions vérifiées sur 2 sources). Garder le format qui marche le mieux.
 - 21/12 « Tu sais que tu viens de Bretagne quand… » V1 ✅ programmée
 - 23/12 « Avant / Maintenant » n°1 Grand'Porte de Saint-Malo ✅ programmée (bretagne/avant_maintenant.py ; CP 1910 domaine public + photo Dennis G. Jarvis CC BY-SA 2.0)
-- 30/12 « Avant / Maintenant » n°2 : À FAIRE (autre lieu très connu)
+- 30/12 « Les mots qu'on ne dit qu'en Bretagne » n°1 (décision du 21/12, voir plus bas) ; « Avant / Maintenant » n°2 le 06/01
 - 28/12 « Tu sais que tu viens de Bretagne quand… » V2 (avec les réponses du 21/12)
 
 ## Contrôle qualité obligatoire avant toute carte (Anthony, 12/12)
