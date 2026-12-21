@@ -33,7 +33,8 @@ def main():
     a = argparse.ArgumentParser(); a.add_argument('--date'); a.add_argument('--force', action='store_true')
     x = a.parse_args()
     jour = dt.date.fromisoformat(x.date) if x.date else dt.datetime.now(PARIS).date()
-    if not x.force and ((jour - DEBUT).days < 0 or (jour - DEBUT).days % 2):
+    # Depuis le 21/12/2026 (décision d'Anthony) : 3 fois par semaine, lundi, mercredi et vendredi.
+    if not x.force and ((jour - DEBUT).days < 0 or jour.weekday() not in (0, 2, 4)):
         print('Pas de jeu de la carte aujourd’hui.'); return
     existants = deja()
     if any(n.startswith(jour.isoformat()) and '_reponse_' not in n for n in existants):
