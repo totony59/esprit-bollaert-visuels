@@ -88,7 +88,7 @@ def club_style(name):
 def team(name):
     style = club_style(name)
     if len(name) > 10:  # noms longs (ex. REIPERTSWILLER) : police réduite pour ne pas être coupés
-        style = style[:-1] + f';font-size:{max(40, int(88 * 10 / len(name)))}px"'
+        style = style[:-1] + f';font-size:{max(36, int(88 * 8 / len(name)))}px"'
     return f'<div class="team" {style}>{html.escape(name)}</div>'
 
 
