@@ -6,7 +6,7 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - 17/11 n°1 musique ✅
 - 08/12 n°2 sport ✅ programmée
 - 22/12 n°3 mer ✅ programmée (décalée du 15/12)
-- 29/12 n°4 lettres (écrivains, poètes, conteurs)
+- 29/12 n°4 lettres (écrivains, poètes, conteurs) ✅ programmée
 - 05/01 n°5 histoire
 - 12/01 n°6 cinéma & télé · 19/01 n°7 cuisine & chefs · 26/01 n°8 sciences & inventeurs · puis V2 musique, V2 sport (noms cités en commentaires, vérifiés) le vendredi
 
@@ -14,7 +14,7 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - 26/11 spécialités ✅
 - 10/12 festivals ✅ programmée
 - 24/12 coiffes ✅ programmée (décalée du 17/12)
-- 31/12 records (voir idees/carte-records.md)
+- 31/12 records (voir idees/carte-records.md) ✅ programmée
 - 07/01 V2 spécialités (avec les commentaires) ; puis V2 festivals, V2 coiffes, nouvelles cartes (légendes, îles, phares, châteaux)
 - V2 spécialités (avec les commentaires) à placer en janvier
 
@@ -27,8 +27,8 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 - Formats validés par Anthony le 17/12 : LUNDI « Tu sais que tu viens de Bretagne quand… » (bretagne/liste.py, rubrique « 100 % BRETON », V1 puis V2 avec les meilleures réponses des commentaires, sans nom d'abonné) ; MERCREDI « Avant / Maintenant » (une carte postale ancienne du DOMAINE PUBLIC d'un lieu très connu, + une photo actuelle du même lieu à licence vérifiée CC0/CC BY/CC BY-SA, en une seule image montée haut « VERS 1900 » / bas « AUJOURD'HUI » ; question « Vous l'avez connu comment ? » ; crédits des deux photos). En janvier : « Les mots qu'on ne dit qu'en Bretagne » (expressions vérifiées sur 2 sources). Garder le format qui marche le mieux.
 - 21/12 « Tu sais que tu viens de Bretagne quand… » V1 ✅ programmée
 - 23/12 « Avant / Maintenant » n°1 Grand'Porte de Saint-Malo ✅ programmée (bretagne/avant_maintenant.py ; CP 1910 domaine public + photo Dennis G. Jarvis CC BY-SA 2.0)
-- 30/12 « Les mots qu'on ne dit qu'en Bretagne » n°1 (décision du 21/12, voir plus bas) ; « Avant / Maintenant » n°2 le 06/01
-- 28/12 « Tu sais que tu viens de Bretagne quand… » V2 (avec les réponses du 21/12)
+- 30/12 « Les mots qu'on ne dit qu'en Bretagne » n°1 ✅ programmée (« à dreuz » et « en distribil » écartés, 1 seule source) ; « Avant / Maintenant » n°2 le 06/01
+- 28/12 « Tu sais que tu viens de Bretagne quand… » V2 (avec les réponses du 21/12) ✅ programmée
 
 ## Contrôle qualité obligatoire avant toute carte (Anthony, 12/12)
 - Limites des départements : uniquement le fond EXACT (departements.geojson) — plus jamais l'affiche ChatGPT, dont les contours sont faux.
