@@ -48,5 +48,15 @@
     ],
     "date": "2026-12-13",
     "gagnant": null
+  },
+  {
+    "poste": "LE MILIEU RELAYEUR",
+    "joueurs": [
+      "Seko Fofana",
+      "Mickaël Debève",
+      "Adrien Thomasson"
+    ],
+    "date": "2026-12-27",
+    "gagnant": null
   }
 ]
