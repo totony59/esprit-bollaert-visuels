@@ -21,7 +21,8 @@ DEPUIS LE 17/12 : programmation AUTONOME sans validation (voir consignes.md « P
 ## Vendredi 16h — La Bretagne vue par vous (mise à jour hebdo)
 - 11/12 relance « quel est votre coin de paradis ? » ✅ programmée (aucun nouveau lieu depuis le 12/11)
 - 18/12 : 149 lieux (+24) ✅ programmée
-- 25/12 et suivants : mise à jour avec les lieux cités sous le dernier post « vue par vous » (exporter ses commentaires)
+- 01/01/2027 : 158 lieux (+9) ✅ programmée (premier vendredi du mois ; site du Bilio à Fégréac écarté, non vérifié)
+- Prochaine : vendredi 05/02/2027 (premier vendredi de février), avec les commentaires du post du 01/01
 
 ## Lundi et mercredi 16h — (duels ARRÊTÉS le 17/12 par Anthony : ils ne marchent pas)
 - Formats validés par Anthony le 17/12 : LUNDI « Tu sais que tu viens de Bretagne quand… » (bretagne/liste.py, rubrique « 100 % BRETON », V1 puis V2 avec les meilleures réponses des commentaires, sans nom d'abonné) ; MERCREDI « Avant / Maintenant » (une carte postale ancienne du DOMAINE PUBLIC d'un lieu très connu, + une photo actuelle du même lieu à licence vérifiée CC0/CC BY/CC BY-SA, en une seule image montée haut « VERS 1900 » / bas « AUJOURD'HUI » ; question « Vous l'avez connu comment ? » ; crédits des deux photos). En janvier : « Les mots qu'on ne dit qu'en Bretagne » (expressions vérifiées sur 2 sources). Garder le format qui marche le mieux.
